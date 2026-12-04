@@ -1,5 +1,5 @@
 // Enclosure Studio service worker: keeps the app available offline and picks up new versions
-const CACHE = 'enclosure-studio-a244bcec43';
+const CACHE = 'enclosure-studio-6d38cecf2b';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); });
 self.addEventListener('activate', e => {
